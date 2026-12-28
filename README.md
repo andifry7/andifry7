@@ -34,19 +34,19 @@
     <td width="55%" valign="top">
       <br/>
       <ul>
-        <li>🎓 Pursuing a degree in <b>Informatics (Computer Science)</b> at UISI</li>
-        <li>💻 Passionate about <b>Full-Stack Web Development</b> (Frontend &amp; Backend)</li>
-        <li>⚙️ Focused on writing clean, maintainable code and building reliable systems</li>
-        <li>🚀 Enjoy transforming simple ideas into practical digital solutions</li>
+        <li><img src="https://api.iconify.design/lucide/graduation-cap.svg?color=%237AA2F7" width="16" align="center" alt="" />&nbsp; Pursuing a degree in <b>Informatics (Computer Science)</b> at UISI</li>
+        <li><img src="https://api.iconify.design/lucide/laptop.svg?color=%237AA2F7" width="16" align="center" alt="" />&nbsp; Passionate about <b>Full-Stack Web Development</b> (Frontend &amp; Backend)</li>
+        <li><img src="https://api.iconify.design/lucide/settings.svg?color=%237AA2F7" width="16" align="center" alt="" />&nbsp; Focused on writing clean, maintainable code and building reliable systems</li>
+        <li><img src="https://api.iconify.design/lucide/rocket.svg?color=%237AA2F7" width="16" align="center" alt="" />&nbsp; Enjoy transforming simple ideas into practical digital solutions</li>
       </ul>
     </td>
     <td width="45%" valign="top">
-      <h4>🎯 Current Focus</h4>
+      <h4><img src="https://api.iconify.design/lucide/target.svg?color=%23BB9AF7" width="16" align="center" alt="" />&nbsp; Current Focus</h4>
       <ul>
-        <li>🗄️ SQL &amp; Relational Database Design</li>
-        <li>🔧 Scalable Backend Architecture</li>
-        <li>🎨 Modern Frontend &amp; UI/UX Fundamentals</li>
-        <li>📊 Data Structures &amp; Algorithms</li>
+        <li><img src="https://api.iconify.design/lucide/database.svg?color=%237AA2F7" width="16" align="center" alt="" />&nbsp; SQL &amp; Relational Database Design</li>
+        <li><img src="https://api.iconify.design/lucide/server.svg?color=%237AA2F7" width="16" align="center" alt="" />&nbsp; Scalable Backend Architecture</li>
+        <li><img src="https://api.iconify.design/lucide/palette.svg?color=%237AA2F7" width="16" align="center" alt="" />&nbsp; Modern Frontend &amp; UI/UX Fundamentals</li>
+        <li><img src="https://api.iconify.design/lucide/braces.svg?color=%237AA2F7" width="16" align="center" alt="" />&nbsp; Data Structures &amp; Algorithms</li>
       </ul>
     </td>
   </tr>
