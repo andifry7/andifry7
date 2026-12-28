@@ -72,6 +72,7 @@
 
 <p align="center">
   <img
+<<<<<<< HEAD
     src="https://github-stats-extended.vercel.app/api?username=andifry7&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true"
     height="175"
     alt="Andifry's GitHub Stats"
@@ -79,6 +80,13 @@
   <img
     src="https://streak-stats.demolab.com?user=andifry7&theme=tokyonight&hide_border=true"
     height="175"
+=======
+  src="https://github-stats-extended.vercel.app/api?username=andifry7&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true" height="160" alt="Andifry's GitHub Stats"
+  />
+  <img
+    src="https://streak-stats.demolab.com?user=andifry7&theme=tokyonight&hide_border=true"
+    height="160"
+>>>>>>> 276e1d0ad13a2b063550362b145f3fa2570ca897
     alt="Andifry's GitHub Streak"
   />
 </p>
